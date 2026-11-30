@@ -1,0 +1,6 @@
+dataset,issue,action,rows_affected
+gender_edu_gap,Historical rows before 1970 (reconstructed estimates),Excluded from modern analysis,3540.0
+out_of_school_children,NGA absent from file,"Fill from WDI out-of-school rates (SE.PRM.UNER.ZS, SE.SEC.UNER.LO.ZS) if provided",
+out_of_school_children,TZA absent from file,"Fill from WDI out-of-school rates (SE.PRM.UNER.ZS, SE.SEC.UNER.LO.ZS) if provided",
+out_of_school_children,UGA absent from file,"Fill from WDI out-of-school rates (SE.PRM.UNER.ZS, SE.SEC.UNER.LO.ZS) if provided",
+learning_adjusted_years,Value identical to previous edition (likely carried forward),Flagged; latest distinct value used,20.0

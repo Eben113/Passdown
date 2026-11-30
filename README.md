@@ -54,12 +54,6 @@ python tools/make_app_data.py        # app config + synthetic demo marketplace
 
 All data-quality decisions are logged in `data/processed/data_quality_log.csv`.
 
-## Honest limitations
-- The primary→secondary drop is a same-year comparison of enrolment, not a tracked cohort.
-- The price sample is small (11 used, 19 new prices, no matched titles), so pricing is a calibrated rule, not a trained model. The app logs matched prices so a gradient-boosting model can replace it after the pilot (around 150 pairs).
-- The carbon factor comes from one European life-cycle assessment; textbook weight is an assumption (0.25–0.6 kg).
-- Impact scales linearly with adoption; we don't claim a causal effect on enrolment.
-- Marketplace and swap data in the app are synthetic.
 
 ## Repository layout
 ```
